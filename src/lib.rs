@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-adaptability — comprehensive adaptability assessment component.
 //!
 //! Provides adaptability assessment for systems, applications, and organizations,

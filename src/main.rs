@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-adaptability — adaptability assessment CLI.
 //!
 //! Commands:
