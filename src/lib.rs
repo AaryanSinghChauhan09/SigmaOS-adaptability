@@ -272,11 +272,11 @@ impl AdaptabilityTracker {
             recommendations: vec![],
             assessment_date: std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)
-                .unwrap()
+                .unwrap_or_default()
                 .as_secs(),
             valid_until: std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)
-                .unwrap()
+                .unwrap_or_default()
                 .as_secs()
                 + 2592000, // 30 days
         };
