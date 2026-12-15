@@ -24,9 +24,7 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-adaptability [--file PATH] <command>\n\
+const USAGE: &str = "usage: sigmaos-adaptability [--file PATH] <command>\n\
          \n\
          commands:\n\
          \x20 assessment add <name> <system|app|org|process|tech> <subject-id>\n\
@@ -34,9 +32,16 @@ fn usage() -> ! {
          \x20 strategy add <id> <name> <domain> <priority>\n\
          \x20 strategies\n\
          \x20 search <query>\n\
-         \x20 stats"
-    );
+         \x20 stats";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn state_path(args: &[String]) -> Result<(PathBuf, Vec<String>), ExitCode> {
@@ -135,7 +140,7 @@ fn priority_name(p: &StrategyPriority) -> &'static str {
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let (path, rest) = match state_path(&args) {
         Ok(v) => v,
