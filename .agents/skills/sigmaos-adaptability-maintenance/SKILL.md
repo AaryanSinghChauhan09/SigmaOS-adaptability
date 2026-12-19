@@ -1,6 +1,6 @@
 ---
 name: sigmaos-adaptability-maintenance
-description: Maintain SigmaOS-adaptability (system): Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis.
+description: "Maintain SigmaOS-adaptability (system): Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis."
 ---
 
 # SigmaOS-adaptability Maintenance & Parity Skill
