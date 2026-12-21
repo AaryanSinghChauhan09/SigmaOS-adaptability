@@ -4,7 +4,7 @@ Provides adaptability assessment for systems, applications, and organizations, i
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-adaptability`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
