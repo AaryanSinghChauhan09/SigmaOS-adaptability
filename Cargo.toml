@@ -3,7 +3,7 @@ name = "SigmaOS-adaptability"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component - part of multi-repository architecture"
+description = "Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis."
 
 [lib]
 name = "adaptability"
