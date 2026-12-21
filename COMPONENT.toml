@@ -7,7 +7,7 @@ description = "Provides adaptability assessment for systems, applications, and o
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-adaptability"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
