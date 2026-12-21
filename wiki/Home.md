@@ -4,7 +4,7 @@ This repository is currently a minimal no_std component identity scaffold. Its l
 
 ## Overview
 
-`SigmaOS-adaptability` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-adaptability` — Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
