@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adaptability.
+- **Description:** Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-adaptability` · Version `0.1.0` · Kind `sources_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
